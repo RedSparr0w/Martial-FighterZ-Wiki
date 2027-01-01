@@ -1,0 +1,15 @@
+{
+  "id": "./",
+  "name": "Martial FighterZ Wiki",
+  "short_name": "Martial FighterZ Wiki",
+  "description": "Warriors, equipment, and progression reference for Martial FighterZ.",
+  "start_url": "./launch.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffedc5",
+  "theme_color": "#301d32",
+  "icons": [
+    { "src": "./wiki-icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./wiki-icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
