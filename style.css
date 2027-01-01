@@ -378,9 +378,8 @@ img[data-warrior-idle] { animation: none; }
 /* Tables */
 .table-tools { display: flex; align-items: center; gap: 12px; margin: 16px 0 8px; }
 .table-tools input { max-width: 360px; }
-.row-count, .scroll-hint { color: var(--muted); font-size: 12px; }
+.row-count { color: var(--muted); font-size: 12px; }
 .row-count { white-space: nowrap; }
-.scroll-hint { margin: 8px 0 0; }
 .table-tools:has(select) { flex-wrap: wrap; gap: 8px; }
 .scroll { max-width: 100%; margin: 8px 0; overflow-x: auto; overscroll-behavior-x: contain; }
 .scroll:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
